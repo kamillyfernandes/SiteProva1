@@ -1,0 +1,194 @@
+*{ /*selecionando a pagina inteira e tirando todos os espacemntos dela */
+    padding: 0;
+    margin: 0;
+}
+
+.logo{    /*arrumando a logo do topo da pagina (.=class)*/
+    width: 100px; /*Define a largura*/
+    height: 80px; /*Define a altura*/
+}
+
+body>header{ /*header que é filho direto do body*/
+  
+    background-color: crimson; /*Cor da parte superior (logo + titulo)*/
+    color: rgb(0, 0, 0);
+    display: flex; /*Ativa o fleBox, Permitindo organizar os elementos*/
+    flex-wrap: wrap; /* permite quebrar linha colocando a logo eo o titulo juntos */
+    position: fixed; /*o conteudo fica fixo na tela, mesmo quando rolar a pagina para baixo*/
+    top: 0; /*gruda o conteudo no topo da pagina*/
+    width: 100%;  /* para ocupar todo espaço da tela */
+    z-index: 1100;/*Mantém o cabeçalho acima dos outros componentes*/
+}
+
+header figure{ /*selecionando a figura dentro do header*/
+     margin-left: 20px; /*Espaço da esquerda*/
+     display: inline-block; /*Permite que a figura fique ao lado do título*/
+}
+
+header h1{
+    display: inline-block; /*Permite que o título fique ao lado da figura*/
+    margin-left: 20px; /*dando espacamento a esquerda*/
+    margin-top: 20px; /*dando espacamento encima da pagina*/
+    font-size: 28px;
+    color: #3d0000;
+}
+
+nav{
+    background-color: lightpink;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 15px; /*Dando espacamento para desgrudarda borda*/
+    width: 100%;
+    position: relative;
+    display: block;
+    clear: both; /*Impede que elemento fique ao lado do elemento*/
+    z-index: 1000;
+}
+ nav ul{
+    
+    list-style-type: none; /*Tira as bolinhas da lista*/
+    display: flex; /*Ativa o flexbox para organizar os itens da lista um ao lado da outro*/
+    justify-content: center; /*Centraliza os itens da lista horizontalmente*/
+}
+nav ul li{
+    
+    margin: 0 25px; /*Dando espaçamento entre os itens da lista*/
+}
+
+nav ul li a{
+    
+    color: white;
+    text-decoration: none; /*Remove o sublinhado dos links*/
+    display: flex;
+    align-items: center;
+
+}
+
+
+main{
+    max-width:1000px; /*define que o conteudo principal pode ter apenas 1000px de largura*/
+    margin:auto;  /*centraliza o mai sna tela dividindo a esquerda e a direita*/
+    padding:20px;  /*Cria um espaçamento interno evitando que o conteudo grude na tela*/
+    margin-top: 180px; /* EMPURRA o conteúdo para baixo */
+}
+
+.container{
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.conteudo{
+    flex: 3;   /* ocupa mais espaço */
+}
+
+.lateral{
+    flex: 1;   /* ocupa menos espaço */
+    background-color: #f8f8f8;
+    padding: 15px;
+    border-radius: 8px;
+    height: fit-content;
+}
+
+
+.informacao{
+    position: relative;
+    margin-bottom: 40px;
+}
+.informacao p{
+    max-width: 600px;
+}
+/*Mudar o section das habilidades*/
+section{
+   
+    width: 70%;  /*ocipa 70% da largurac do main*/
+    margin-top:0;  /*Remove o espaçamento superior*/
+}
+section ul{
+    margin-top: 10px;  /*dando Espaço entre o título e a lista*/
+    padding-left: 20px;  /*Remove o recuo padrão da lista*/
+    text-align: center; /*Vai centralizar o conteúdo*/
+}
+section ul li{
+    list-style: square; /*Troca a bolinha padrao por uma quadrado*/
+    list-style-position: inside; /*Mantém o marcador junto ao texto*/
+}
+section ul li:hover{
+    color: #e42242;
+    transform:translateX(5px); /*move o elem,ento levemente para a direita*/
+    cursor:pointer /*Muda o cursor para a mão*/
+}
+
+article header{ /*selecionando o header dentro do article*/
+    all: unset; /*Limpa heranças problemáticas remove todos os elementos desse elemento*/
+    display:inline-block;  /*Permite que o header fique ao lado do conteúdo do article*/
+    color:white ;
+    background: linear-gradient(45deg,  #e01a45, #e790a3);
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+article ul{
+    margin-top:10px;
+    padding-left:0;      /* remove recuo */
+    list-style-position:inside;
+    text-align:left;     /* alinha na mesma linha do header */
+}
+
+
+aside{
+    float:right; /*flutua para a direita permitindo que outro elemento fique a esquerda */
+    width: 30%; /*define que vai ucupar 30% da largura do main*/
+    background-color: #eee;
+    padding: 10px;
+    border-radius: 8px; /*Dando bordas arredondadas*/
+    margin-top: 5; /*Remove o espaçamento superior*/
+}
+
+section, article{
+    margin-bottom: 30px; /*Dando espaçamento entre a seção e a tabela*/
+}
+
+/*A+AJUSTANDO A TABELA*/
+th, td { /* cabeçalho e conteúdo da tabela */
+    border: 1px solid #333; /*Borda da tabela*/
+    padding: 1px; /*espacamento da tabela */
+    text-align: left; /*texto alinhado à esquerda */
+}
+
+thead {
+    background-color: #d42551;
+    color: #eee;
+}
+
+tfoot {
+    background-color: #db3769;
+     color: #eee;
+}
+
+.tabela{
+    margin-left: 0; /*Alinhando a tabela à esquerda*/
+    width: 60%;
+}
+
+
+table {
+    border-collapse: collapse; /*Juntas as bordas*/
+    margin: 30px auto; /* espaço encima e embaixo e auto= centraliza horizontalmente */
+    font-family: Arial, Helvetica, sans-serif; /*Define a fonte da tabela*/
+}
+
+
+footer{
+    background-color: crimson;
+    color: antiquewhite;
+    text-align: center;
+    position: fixed; /*Se ajusta de acordo com o conteúdo*/
+    bottom: 0; /*Fixa o rodapé na parte inferior da página*/
+    padding: 10px; /*espaçamento interno do footer*/
+    width: 100%; /* largura do footer para oucupar todo o espaço da tela */
+
+}
